@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="assets/profile-banner.svg" alt="Irsya Wahyudi profile banner" width="100%" />
+</div>
+
 # IRSYA WAHYUDI
 
 **Aspiring Developer · AI Explorer · 3D Creator**
